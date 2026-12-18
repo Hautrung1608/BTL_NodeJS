@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Thư viện Sách</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Quản lý Thư viện Sách</h1>
+    <nav id="tabs"></nav>
+  </header>
+
+  <main>
+    <section class="card form-card">
+      <h2 id="form-title">Thêm mới</h2>
+      <form id="form" autocomplete="off"></form>
+    </section>
+
+    <section class="card list-card">
+      <div class="list-head">
+        <h2 id="list-title">Danh sách</h2>
+        <input id="search" type="search" placeholder="Tìm kiếm...">
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead id="thead"></thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
